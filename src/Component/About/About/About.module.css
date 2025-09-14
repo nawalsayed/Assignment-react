@@ -1,0 +1,12 @@
+.aboutSection {
+  background-color: #1abc9c;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.line {
+  width: 60px;
+  height: 4px;
+  background-color: white;
+}
